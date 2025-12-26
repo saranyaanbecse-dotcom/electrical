@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential Services</title>
+     <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+   * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: #fff;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo span {
+  font-size: 12px;
+  color: #ff6a00;
+}
+
+.top-actions a {
+  margin-left: 12px;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.call-btn {
+  background: #ff6a00;
+  color: #fff;
+}
+
+.book-btn {
+  border: 2px solid #ff6a00;
+  color: #ff6a00;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #e35a19;
+  display: flex;
+  align-items: center;
+  padding: 12px 40px;
+}
+
+.search-box input {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  width: 260px;
+  margin-right: 30px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* DROPDOWN */
+.dropdown:hover .mega-menu {
+  display: flex;
+}
+
+.mega-menu {
+  display: none;
+  position: absolute;
+  top: 48px;
+  left: -300px;
+  width: 1100px;
+  background: #c43b00;
+  padding: 40px;
+  gap: 60px;
+  z-index: 999;
+}
+
+/* COLUMNS */
+.column h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.column ul {
+  list-style: none;
+}
+
+.column ul li {
+  color: #fff;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.highlight p {
+  color: #fff;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.commercial-hero {
+  background: #3578c4;
+  color: #fff;
+  padding: 80px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.commercial-text {
+  max-width: 600px;
+}
+
+.commercial-text h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.commercial-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* CIRCULAR IMAGE */
+.commercial-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid #3578c4;
+}
+
+/* CARDS SECTION */
+.commercial-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 80px 100px;
+  background: #ffffff;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* CARD CONTENT */
+.card-content {
+  background: #0b5ed7;
+  color: #fff;
+  padding: 25px;
+  position: relative;
+  min-height: 150px;
+}
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b5ed7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .commercial-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .commercial-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .commercial-image img {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+/* GRID */
+.service-grid {
+  padding: 60px 100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* CARD */
+.service-card {
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.15);
+  background: #fff;
+}
+
+/* IMAGE */
+.service-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.service-content {
+  background: #0b5ed7;
+  color: #fff;
+  padding: 26px;
+  position: relative;
+  min-height: 150px;
+}
+
+.service-content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* ARROW BUTTON */
+.arrow-btn {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b5ed7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+    padding: 30px;
+  }
+}
+
+
+/* SECTION */
+.contact-section {
+  background: #e16634;
+  padding: 80px 100px;
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.contact-left {
+  color: #fff;
+  max-width: 420px;
+}
+
+.contact-left small {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.contact-left h2 {
+  font-size: 32px;
+  margin: 12px 0 40px;
+}
+
+.info-card {
+  background: #ffffff;
+  color: #000;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.info-card .icon {
+  width: 48px;
+  height: 48px;
+  background: #e16634;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.info-card strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* FORM CARD */
+.contact-form {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 40px;
+  width: 100%;
+  max-width: 680px;
+}
+
+/* FORM */
+form {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.field {
+  flex: 1;
+}
+
+.field.full {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #000;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #333;
+  outline: none;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 16px;
+  background: #e16634;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-section {
+    flex-direction: column;
+    padding: 50px 30px;
+  }
+
+  .contact-left {
+    max-width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
+
+
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#e56127;
+    padding:70px 6%;
+    color:#fff;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr 1.2fr;
+    gap:50px;
+}
+
+/* LEFT COLUMN */
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.footer-text{
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:20px;
+    max-width:300px;
+}
+
+.social-icons{
+    display:flex;
+    gap:12px;
+}
+
+.social-icons a{
+    width:36px;
+    height:36px;
+    border:1px solid #fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* HEADINGS */
+.footer h4{
+    font-size:18px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+/* LINKS */
+.footer ul{
+    list-style:none;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+}
+
+.footer ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+/* CONTACT */
+.footer-contact li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    margin-bottom:12px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+    .footer-container{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:576px){
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+    <header class="top-header">
+  <div class="logo">ED <span>Electric dreams</span></div>
+
+  <div class="top-actions">
+    <a href="#" class="call-btn">Call(+91)1234567890</a>
+    <a href="#" class="book-btn">Book Now</a>
+  </div>
+</header>
+
+<nav class="navbar">
+  <div class="search-box">
+    <input type="text" placeholder="Search electricians">
+  </div>
+
+  <ul class="menu">
+    <li><a href="home.html">Home</a></li>
+
+    <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+
+      <!-- DROPDOWN -->
+      <div class="mega-menu">
+        <div class="column">
+          <a href="services.html"><h4>Commercial services</h4></a>
+          <ul>
+            <li>Commercial Lighting Installation</li>
+            <li>Commercial Electrician</li>
+            <li>Commercial Lighting</li>
+            <li>Commercial Switchboard</li>
+            <li>Electrical Testing & Tagging</li>
+            <li>Electrical Maintenance</li>
+            <li>Electrical Safety Inspection</li>
+            <li>Emergency & Outdoor Security Lighting</li>
+          </ul>
+        </div>
+
+        <div class="column">
+          <a href="residential.html"><h4>Residential services</h4></a>
+          <ul>
+            <li>Air Conditioner Installation</li>
+            <li>Appliance Installation</li>
+            <li>CCTV & Alarm Installation</li>
+            <li>Digital Antenna & TV Installation</li>
+            <li>Electrical Safety Inspection</li>
+            <li>Energy Assessment & Management</li>
+            <li>Smart Home Installation</li>
+            <li>Lighting, Fans and PowerPoints</li>
+            <li>Smoke Alarm Installation</li>
+            <li>Switchboard Health Check</li>
+          </ul>
+        </div>
+
+        <div class="column highlight">
+          <h4>Why Choose Us?</h4>
+          <p>
+            Trusted since 2015, we provide high-quality workmanship,
+            competitive pricing, and outstanding customer service.
+          </p>
+        </div>
+      </div>
+    </li>
+
+    <li><a href="emergency electrician.html">Emergency electrician</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="area.html">Areas we services</a></li>
+    <li><a href="account.html">Account</a></li>
+    <li><a href="cart.html">Cart</a></li>
+  </ul>
+</nav>
+ 
+<!-- HEADER SECTION -->
+<section class="commercial-hero">
+  <div class="commercial-text">
+    <h1>Residential Services</h1>
+    <p>
+      Residential Electricians handle the electrical systems in homes, including installation, maintenance, and repairs.
+      They ensure safe and reliable electrical function, from wiring and lighting to appliances and panels.
+      
+    </p>
+  </div>
+
+  <div class="commercial-image">
+    <img src="res.jpg"
+         alt="Electrician working">
+  </div>
+</section>
+
+<!-- SERVICES CARDS -->
+<section class="commercial-cards">
+  <div class="card">
+    <img src="a1.jpg" alt="">
+    <div class="card-content">
+      <h3>Air Conditioner installation</h3>
+      <p>Safe and correct installation of  an air Conditioner</p>
+      <span class="arrow">→</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="a2.jpg" alt="">
+    <div class="card-content">
+      <h3>Appliance Installation</h3>
+      <p>Can install or connect electrical appliances like ovens, refrigerators</p>
+      <span class="arrow">→</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="a3.jpg" alt="">
+    <div class="card-content">
+      <h3>CCTV & Alarm Installation</h3>
+      <p>Ensuring proper wiring, connections, and compliance with safety regulations</p>
+      <span class="arrow">→</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="service-grid">
+
+  <div class="service-card">
+    <img src="a4.jpg" alt="">
+    <div class="service-content">
+      <h3>Digital Antenna & Tv Installation</h3>
+      <p>Efficiently install a television</p>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <img src="light.jpg" alt="">
+    <div class="service-content">
+      <h3>Energy Assessment & Management</h3>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <img src="smart.jpg" alt="">
+    <div class="service-content">
+      <h3>Smart Home Installation</h3>
+      <p>Specializes in integrating and wiring smart devices and systems within a home</p>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <img src="fan.jpg" alt="">
+    <div class="service-content">
+      <h3>Lighting, fans and powerpoints</h3>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <img src="alarm.jpg" alt="">
+    <div class="service-content">
+      <h3>Smoke alarm Installation</h3>
+      <p>Install hardwired smoke alarms, ensuring proper wiring</p>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+  <div class="service-card">
+    <img src="check.jpg" alt="">
+    <div class="service-content">
+      <h3>Switchboard Health check</h3>
+      <p>Inspecting for physical damage, testing circuit breakers and connections.</p>
+      <span class="arrow-btn">→</span>
+    </div>
+  </div>
+
+</section>
+
+
+<section class="contact-section">
+
+  <!-- LEFT CONTENT -->
+  <div class="contact-left">
+    <small>Get in Touch</small>
+    <h2>Contact Electric Dreams</h2>
+
+    <div class="info-card">
+      <div class="icon">📞</div>
+      <div>
+        <strong>Call us 24/7</strong>
+        <p>(+91)1234567890</p>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <div class="icon">📞</div>
+      <div>
+        <strong>$ Callout free</strong>
+        <p>During business hours (7.00 AM - 5.00 PM)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT FORM -->
+  <div class="contact-form">
+    <form>
+      <div class="row">
+        <div class="field">
+          <label>First Name</label>
+          <input type="text" placeholder="First Name">
+        </div>
+        <div class="field">
+          <label>Last name</label>
+          <input type="text" placeholder="Last Name">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Phone Number</label>
+          <input type="text" placeholder="Phone number">
+        </div>
+        <div class="field">
+          <label>Email address</label>
+          <input type="email" placeholder="Email id">
+        </div>
+      </div>
+
+      <div class="field full">
+        <label>Address (Optional)</label>
+        <input type="text" placeholder="Address">
+      </div>
+
+      <div class="field full">
+        <label>How can we help?</label>
+        <textarea placeholder="Type your message..."></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</section><br><br>
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- ABOUT -->
+        <div>
+            <div class="footer-logo">
+                <img src="logo.jpg" width="50px"> Electric dreams
+            </div>
+            <p class="footer-text">
+                Voltaic Electrical provides expert residential,
+                commercial, and emergency electrical services
+                across Perth.
+            </p>
+            <div class="social-icons">
+                <a href="#">G</a>
+                <a href="#">in</a>
+            </div>
+        </div>
+
+        <!-- SERVICES -->
+        <div>
+            <h4>Services</h4>
+            <ul>
+                <li><a href="#">Lighting</a></li>
+                <li><a href="#">Private Power Poles</a></li>
+                <li><a href="#">Smoke Alarms</a></li>
+                <li><a href="#">EV Chargers</a></li>
+                <li><a href="#">Air Conditioning</a></li>
+                <li><a href="#">Thermographic Imaging</a></li>
+                <li><a href="#"><strong>View All</strong></a></li>
+            </ul>
+        </div>
+
+        <!-- COMPANY -->
+        <div>
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service Areas</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div>
+            <h4>Get in Touch</h4>
+            <ul class="footer-contact">
+                <li><i class="fa-solid fa-location-dot"></i> Location, Chennai</li>
+                <li><i class="fa-solid fa-phone"></i> (+91)1234567890</li>
+                <li>✉ Support@electricdreams.com</li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>area we services</title>
+     <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ================= TOP BAR ================= */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 40px;
+      background: #ffffff;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 20px;
+      color: #ff6a00;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 16px;
+    }
+
+    .call-btn {
+      background: #ff6a00;
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    .book-btn {
+      border: 2px solid #ff6a00;
+      color: #ff6a00;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      background: #e85d1c;
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .search-box {
+      background: #fff;
+      padding: 10px 18px;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 260px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      margin-left: auto;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .nav-links a {
+      white-space: nowrap;
+    }
+
+    .cart {
+      position: relative;
+    }
+
+    .cart span {
+      position: absolute;
+      top: -6px;
+      right: -10px;
+      background: #fff;
+      color: #e85d1c;
+      font-size: 11px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+
+    body{
+  background:#ffffff;
+}
+
+/* ===== Section ===== */
+.area-section{
+  max-width:1200px;
+  margin:60px auto;
+  padding:0 20px;
+  text-align:center;
+}
+
+
+
+/* Heading */
+.area-section h2{
+  font-size:32px;
+  color:#f25c19;
+  margin-bottom:15px;
+}
+
+/* Description */
+.area-section p{
+  font-size:16px;
+  font-weight:600;
+  max-width:950px;
+  margin:0 auto 40px;
+  line-height:1.6;
+}
+
+/* ===== Grid ===== */
+.area-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:25px 30px;
+}
+
+/* Area Box */
+.area-box{
+  background:#eeeeee;
+  padding:18px;
+  font-size:16px;
+  font-weight:600;
+  color:#000;
+  border-radius:3px;
+  transition:0.3s;
+  cursor:pointer;
+}
+
+/* Hover */
+.area-box:hover{
+  background:#ff5a1f;
+}
+
+/* Active Highlight */
+.area-box.active{
+  background:#ff5a1f;
+  color:#fff;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+  .area-grid{
+    grid-template-columns:repeat(2, 1fr);
+  }
+}
+
+@media(max-width:500px){
+  .area-grid{
+    grid-template-columns:1fr;
+  }
+}
+/* ===== CTA Section ===== */
+.cta-section{
+  background:#e86327;
+  padding:40px 20px;
+  border-radius:20px;
+  margin:60px auto;
+  max-width:1200px;
+}
+
+.cta-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.cta-container h2{
+  color:#fff;
+  font-size:28px;
+  font-weight:700;
+  line-height:1.3;
+}
+
+/* CTA Button */
+.cta-btn{
+  background:#ffffff;
+  color:#000;
+  padding:14px 26px;
+  border-radius:30px;
+  font-size:16px;
+  font-weight:600;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.cta-btn:hover{
+  background:#f5f5f5;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+  .cta-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .cta-container h2{
+    font-size:22px;
+  }
+}
+
+
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#e56127;
+    padding:70px 6%;
+    color:#fff;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr 1.2fr;
+    gap:50px;
+}
+
+/* LEFT COLUMN */
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.footer-text{
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:20px;
+    max-width:300px;
+}
+
+.social-icons{
+    display:flex;
+    gap:12px;
+}
+
+.social-icons a{
+    width:36px;
+    height:36px;
+    border:1px solid #fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* HEADINGS */
+.footer h4{
+    font-size:18px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+/* LINKS */
+.footer ul{
+    list-style:none;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+}
+
+.footer ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+/* CONTACT */
+.footer-contact li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    margin-bottom:12px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+    .footer-container{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:576px){
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+     <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="logo">
+      <img src="logo.jpg" width="100px">
+      Electric dreams
+    </div>
+
+    <div class="top-actions">
+      <a href="tel:+911234567890" class="call-btn">Call(+91)1234567890</a>
+      <a href="#" class="book-btn">Book Now</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="search-box">
+      <i class="fa fa-search"></i>
+      <input type="text" placeholder="Search electricians" />
+    </div>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <a href="emergency electrician.html">Emergency electrician</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="area.html">Areas we services</a>
+      <a href="account.html">Account</a>
+      <a href="cart.html" class="cart">
+        Cart <span>1</span>
+      </a>
+    </div>
+  </div>
+<section class="area-section">
+  <h2>Areas we services</h2>
+  <p>
+    Below are some areas we provide electrical services to. But, don’t worry if your area is not listed,
+    we likely service your area too!
+  </p>
+
+  <div class="area-grid">
+    <div class="area-box">Ariyalur</div>
+    <div class="area-box">Chengalpattu</div>
+    <div class="area-box">Chennai</div>
+
+    <div class="area-box">Coimbatore</div>
+    <div class="area-box">Cuddalore</div>
+    <div class="area-box">Dharmapuri</div>
+
+    <div class="area-box">Dindigul</div>
+    <div class="area-box">Erode</div>
+    <div class="area-box">Kallakurichi</div>
+
+    <div class="area-box">Kancheepuram</div>
+    <div class="area-box">Kanniyakumari</div>
+    <div class="area-box">Karur</div>
+
+    <div class="area-box">Krishnagiri</div>
+    <div class="area-box">Madurai</div>
+    <div class="area-box">Mayiladuthurai</div>
+
+    <div class="area-box">Nagapattinam</div>
+    <div class="area-box">Namakkal</div>
+    <div class="area-box">Nilgiris</div>
+
+    <div class="area-box">Perambalur</div>
+    <div class="area-box">Pudukkottai</div>
+    <div class="area-box">Ramanathapuram</div>
+
+    <div class="area-box">Ranipet</div>
+    <div class="area-box">Salem</div>
+    <div class="area-box">Sivaganga</div>
+
+    <div class="area-box">Tenkasi</div>
+    <div class="area-box">Tanjavur</div>
+    <div class="area-box">Theni</div>
+
+    <div class="area-box">Thoothukudi</div>
+    <div class="area-box">Thiruchirappalli</div>
+    <div class="area-box">Tirunelveli</div>
+
+    <div class="area-box">Tiruppathur</div>
+    <div class="area-box">Tiruppur</div>
+    <div class="area-box">Tiruvallur</div>
+
+    <div class="area-box">Tiruvannamalai</div>
+    <div class="area-box">Tiruvarur</div>
+    <div class="area-box">Vellore</div>
+
+    <div class="area-box">Viluppuram</div>
+    <div class="area-box">Virudhunagar</div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="cta-container">
+    <h2>Get in Touch with Electric Dreams<br>Electrical Today</h2>
+    <a href="tel:+911234567890" class="cta-btn">
+      Call(+91)1234567890
+    </a>
+  </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- ABOUT -->
+        <div>
+            <div class="footer-logo">
+                <img src="logo.jpg" width="50px"> Electric dreams
+            </div>
+            <p class="footer-text">
+                Voltaic Electrical provides expert residential,
+                commercial, and emergency electrical services
+                across Perth.
+            </p>
+            <div class="social-icons">
+                <a href="#">G</a>
+                <a href="#">in</a>
+            </div>
+        </div>
+
+        <!-- SERVICES -->
+        <div>
+            <h4>Services</h4>
+            <ul>
+                <li><a href="#">Lighting</a></li>
+                <li><a href="#">Private Power Poles</a></li>
+                <li><a href="#">Smoke Alarms</a></li>
+                <li><a href="#">EV Chargers</a></li>
+                <li><a href="#">Air Conditioning</a></li>
+                <li><a href="#">Thermographic Imaging</a></li>
+                <li><a href="#"><strong>View All</strong></a></li>
+            </ul>
+        </div>
+
+        <!-- COMPANY -->
+        <div>
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service Areas</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div>
+            <h4>Get in Touch</h4>
+            <ul class="footer-contact">
+                <li><i class="fa-solid fa-location-dot"></i>Location, Chennai</li>
+                <li><i class="fa-solid fa-phone"></i> (+91)1234567890</li>
+                <li>✉ Support@electricdreams.com</li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

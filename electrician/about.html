@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+      <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ================= TOP BAR ================= */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 40px;
+      background: #ffffff;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 20px;
+      color: #ff6a00;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 16px;
+    }
+
+    .call-btn {
+      background: #ff6a00;
+      color: #fff;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    .book-btn {
+      border: 2px solid #ff6a00;
+      color: #ff6a00;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      background: #e85d1c;
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .search-box {
+      background: #fff;
+      padding: 10px 18px;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 260px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      margin-left: auto;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .nav-links a {
+      white-space: nowrap;
+    }
+
+    .cart {
+      position: relative;
+    }
+
+    .cart span {
+      position: absolute;
+      top: -6px;
+      right: -10px;
+      background: #fff;
+      color: #e85d1c;
+      font-size: 11px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+
+    .about-section{
+  padding:70px 8%;
+  background:#fff;
+}
+
+/* Heading */
+.about-title{
+  color:#e76624;
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.about-subtitle{
+  font-size:18px;
+  color:#000;
+  margin-bottom:40px;
+  max-width:600px;
+}
+
+/* Layout */
+.about-wrapper{
+  display:grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap:50px;
+  align-items:start;
+}
+
+/* Left */
+.about-left img{
+  width:100%;
+  border-radius:6px;
+}
+
+/* Right */
+.about-right h3{
+  font-size:22px;
+  margin-bottom:15px;
+}
+
+.about-right p{
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:15px;
+  color:#333;
+}
+
+.license-list{
+  margin-top:15px;
+}
+
+.license-list p{
+  font-size:14px;
+  margin-bottom:6px;
+  color:#000;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .about-wrapper{
+    grid-template-columns:1fr;
+  }
+}
+
+.services-section{
+  padding:80px 8%;
+  background:#fff;
+}
+
+/* Top Layout */
+.services-top{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:start;
+}
+
+.services-text h2{
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+.services-text p{
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:15px;
+  color:#333;
+}
+
+.services-img img{
+  width:100%;
+  border-radius:6px;
+  object-fit:cover;
+}
+
+/* Bottom Layout */
+.services-bottom{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  margin-top:70px;
+  align-items:start;
+}
+
+.commitment-text h3{
+  font-size:26px;
+  margin-bottom:20px;
+}
+
+.commitment-text p{
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:15px;
+  color:#333;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .services-top,
+  .services-bottom{
+    grid-template-columns:1fr;
+  }
+}
+
+
+
+/* =====================
+   ORANGE CTA BAR
+===================== */
+.cta-bar{
+  background:#e76624;
+  margin:60px 5%;
+  border-radius:25px;
+  padding:40px 50px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.cta-bar h3{
+  color:#fff;
+  font-size:28px;
+  line-height:1.3;
+}
+
+.cta-btn{
+  background:#fff;
+  color:#000;
+  padding:14px 30px;
+  border-radius:30px;
+  font-size:16px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width:900px){
+  .quality-wrapper{
+    flex-direction:column;
+  }
+
+  .cta-bar{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+  }
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#e56127;
+    padding:70px 6%;
+    color:#fff;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr 1.2fr;
+    gap:50px;
+}
+
+/* LEFT COLUMN */
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.footer-text{
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:20px;
+    max-width:300px;
+}
+
+.social-icons{
+    display:flex;
+    gap:12px;
+}
+
+.social-icons a{
+    width:36px;
+    height:36px;
+    border:1px solid #fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* HEADINGS */
+.footer h4{
+    font-size:18px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+/* LINKS */
+.footer ul{
+    list-style:none;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+}
+
+.footer ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+/* CONTACT */
+.footer-contact li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    margin-bottom:12px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+    .footer-container{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:576px){
+    .footer-container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+    <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="logo">
+      <img src="logo.jpg" width="100px">
+      Electric dreams
+    </div>
+
+    <div class="top-actions">
+      <a href="tel:+911234567890" class="call-btn">Call(+91)1234567890</a>
+      <a href="#" class="book-btn">Book Now</a>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="search-box">
+      <i class="fa fa-search"></i>
+      <input type="text" placeholder="Search electricians" />
+    </div>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <a href="emergency electrician.html">Emergency electrician</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="area.html">Areas we services</a>
+      <a href="account.html">Account</a>
+      <a href="cart.html" class="cart">
+        Cart <span>1</span>
+      </a>
+    </div>
+  </div>
+  
+  <section class="about-section">
+
+  <h2 class="about-title">About Electric Dreams</h2>
+  <p class="about-subtitle">
+    We are here to provide tailored solutions that meet your unique electrical needs.
+  </p>
+
+  <div class="about-wrapper">
+
+    <!-- LEFT -->
+    <div class="about-left">
+      <img src="about1.jpg" alt="Electricians Team">
+    </div>
+
+    <!-- RIGHT -->
+    <div class="about-right">
+      <h3>Who we are ?</h3>
+
+      <p>
+        Electric Dreams Group was founded with a passion for powering the community responsibly.
+        We are a team of licensed Master Electricians and certified specialists in solar,
+        air conditioning, and thermal imaging, dedicated to delivering the highest standard of service.
+      </p>
+
+      <div class="license-list">
+        <p><strong>Electrical Contractors License:</strong> 12356</p>
+        <p><strong>Solar Accreditation Australia:</strong> Sg7638297</p>
+        <p><strong>Refrigeration License:</strong> L109876</p>
+        <p><strong>Communication License:</strong> T37634</p>
+        <p>Cat1 Vibration Analysis</p>
+        <p>Cat 1 Infrared Thermal Imaging</p>
+        <p>Member of Master Electricians</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="services-section">
+
+  <!-- OUR SERVICES -->
+  <div class="services-top">
+    <div class="services-text">
+      <h2>Our Services</h2>
+
+      <p>
+        Our comprehensive range of services is designed to address a wide variety of energy needs
+        across residential, commercial, and industrial sectors. From electrical installations
+        and solar systems to EV charging stations, thermal imaging, and industrial lighting,
+        our goal is to offer solutions that not only meet immediate requirements but also support
+        long-term sustainability.
+      </p>
+
+      <p>
+        We work with leading brands like Clipsal, Tesla, and Solar Edge to ensure our clients receive
+        the best products on the market. Whether you’re looking to save on energy costs, reduce
+        environmental impact, or enhance your property’s value, we have the expertise and tools to
+        make it happen.
+      </p>
+    </div>
+
+    <div class="services-img">
+      <img src="about2.jpg" alt="Electrician with Client">
+    </div>
+  </div>
+
+  <!-- OUR COMMITMENT -->
+  <div class="services-bottom">
+
+    <div class="services-img">
+      <img src="about3.jpg" alt="Professional Electricians">
+    </div>
+
+    <div class="commitment-text">
+      <h3>Our Commitment to You</h3>
+
+      <p>
+        At Electric Dreams Solutions Group, client satisfaction isn’t just a goal; it’s the foundation
+        of our business. We’re committed to transparent communication, exceptional customer service,
+        and craftsmanship that lasts.
+      </p>
+
+      <p>
+        From the initial consultation to project completion, we keep our clients informed every step
+        of the way, ensuring their questions are answered, timelines are clear, and expectations are met.
+      </p>
+
+      <p>
+        Our reputation is built on trust and quality, and we take pride in every project we undertake.
+        We’re here to make your transition to efficient, sustainable energy as smooth and rewarding
+        as possible.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CTA ORANGE BAR -->
+<section class="cta-bar">
+  <h3>Get in Touch with Electric Dreams<br>Electrical Today</h3>
+  <a href="tel:+911234567890" class="cta-btn">Call(+91)1234567890</a>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- ABOUT -->
+        <div>
+            <div class="footer-logo">
+                <img src="logo.jpg" width="50px"> Electric dreams
+            </div>
+            <p class="footer-text">
+                Voltaic Electrical provides expert residential,
+                commercial, and emergency electrical services
+                across Perth.
+            </p>
+            <div class="social-icons">
+                <a href="#">G</a>
+                <a href="#">in</a>
+            </div>
+        </div>
+
+        <!-- SERVICES -->
+        <div>
+            <h4>Services</h4>
+            <ul>
+                <li><a href="#">Lighting</a></li>
+                <li><a href="#">Private Power Poles</a></li>
+                <li><a href="#">Smoke Alarms</a></li>
+                <li><a href="#">EV Chargers</a></li>
+                <li><a href="#">Air Conditioning</a></li>
+                <li><a href="#">Thermographic Imaging</a></li>
+                <li><a href="#"><strong>View All</strong></a></li>
+            </ul>
+        </div>
+
+        <!-- COMPANY -->
+        <div>
+            <h4>Company</h4>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service Areas</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div>
+            <h4>Get in Touch</h4>
+            <ul class="footer-contact">
+                <li><i class="fa-solid fa-location-dot"></i>Location, Chennai</li>
+                <li><i class="fa-solid fa-phone"></i> (+91)1234567890</li>
+                <li>✉ Support@electricdreams.com</li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
